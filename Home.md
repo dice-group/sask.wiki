@@ -1,6 +1,6 @@
 Welcome to the sask wiki!
 
-#Ports in use
+## Ports in use
 
 Port | Application
 -----|------
