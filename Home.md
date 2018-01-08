@@ -8,5 +8,6 @@ Port | Application
 2222 | FOX
 2223 | Fred
 2224 | Spotlight
+2300 | Repository
 9090 | Webclient
 9191 | Chatbot
