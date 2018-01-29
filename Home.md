@@ -10,7 +10,7 @@ Port | Application
 2224 | Spotlight
 2300 | Repository
 2301 | Executer
-2400 | Hadoop NameNode
+2400 | Hadoop NameNode Interface
 2401 | Hadoop ResourceManager
 9090 | Webclient
 9191 | Chatbot
