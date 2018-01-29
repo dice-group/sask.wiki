@@ -9,5 +9,8 @@ Port | Application
 2223 | Fred
 2224 | Spotlight
 2300 | Repository
+2301 | Executer
+2400 | Hadoop NameNode
+2401 | Hadoop ResourceManager
 9090 | Webclient
 9191 | Chatbot
