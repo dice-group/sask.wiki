@@ -1,1 +1,13 @@
-coming soon...
+#Apache Hadoop 2.7.0 Docker image
+docker pull sequenceiq/hadoop-docker:2.7.0
+
+#Start docker image with the right ports
+Docker Settings Deamon -> disable Experimental features
+docker run -it -p 2400:50070 -p 2401:8088 sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash
+
+#Start script
+cd $HADOOP_PREFIX
+alias hadoop='$HADOOP_PREFIX/bin/hadoop'
+alias hdfs='$HADOOP_PREFIX/bin/hdfs'
+sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value>\n</property>" /usr/local/hadoop-2.7.0/etc/hadoop/hdfs-site.xml
+/usr/local/hadoop/sbin/./stop-dfs.sh;/usr/local/hadoop/sbin/./start-dfs.sh;hadoop fs -mkdir /user/DICE;hadoop fs -mkdir /user/DICE/repo;hadoop fs -mkdir /user/DICE/workflow
