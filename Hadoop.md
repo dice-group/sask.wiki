@@ -1,8 +1,8 @@
-#Apache Hadoop 2.7.0 Docker image
+#Apache Hadoop 2.7.0 Docker image\n
 docker pull sequenceiq/hadoop-docker:2.7.0
 
-#Start docker image with the right ports
-Docker Settings Deamon -> disable Experimental features
+#Start docker image with the right ports\n
+Docker Settings Deamon -> disable Experimental features\n
 docker run -it -p 2400:50070 -p 2401:8088 sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash
 
 #Start script
