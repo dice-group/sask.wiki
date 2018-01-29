@@ -14,7 +14,7 @@ docker run -it -p 2400:50070 -p 2401:8088 sequenceiq/hadoop-docker:2.7.0 /etc/bo
 cd $HADOOP_PREFIX
 alias hadoop='$HADOOP_PREFIX/bin/hadoop'
 alias hdfs='$HADOOP_PREFIX/bin/hdfs'
-sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value>\n</property>" /usr/local/hadoop-2.7.0/etc/hadoop/hdfs-site.xml
+sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value>\n</property><property><name>dfs.safemode.threshold.pct</name><value>0</value></property>" /usr/local/hadoop-2.7.0/etc/hadoop/hdfs-site.xml
 /usr/local/hadoop/sbin/./stop-dfs.sh;/usr/local/hadoop/sbin/./start-dfs.sh;hadoop fs -mkdir /user/DICE;hadoop fs -mkdir /user/DICE/repo;hadoop fs -mkdir /user/DICE/workflow
 ```
 
