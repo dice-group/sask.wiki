@@ -7,14 +7,14 @@ Docker/Settings/Deamon -> disable "Experimental features"
 
 ### Start docker image with the right ports
 ```
-docker run -it -p 2400:50070 -p 2401:8088 sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash
+docker run -it -p 2400:50070 -p 2401:8088 -p 2402:50075 -h localhost sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash
 ```
 ### Start script
 ```
 cd $HADOOP_PREFIX
 alias hadoop='$HADOOP_PREFIX/bin/hadoop'
 alias hdfs='$HADOOP_PREFIX/bin/hdfs'
-sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value>\n</property><property><name>dfs.safemode.threshold.pct</name><value>0</value></property>" /usr/local/hadoop-2.7.0/etc/hadoop/hdfs-site.xml
+sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value>\n</property><property><name>dfs.safemode.threshold.pct</name><value>0</value></property><property><name>dfs.webhdfs.enabled</name><value>true</value></property>" /usr/local/hadoop-2.7.0/etc/hadoop/hdfs-site.xml
 /usr/local/hadoop/sbin/./stop-dfs.sh;/usr/local/hadoop/sbin/./start-dfs.sh;hadoop fs -mkdir /user/DICE;hadoop fs -mkdir /user/DICE/repo;hadoop fs -mkdir /user/DICE/workflow
 ```
 
