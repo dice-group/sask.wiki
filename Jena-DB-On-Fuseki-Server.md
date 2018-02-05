@@ -3,13 +3,12 @@
 docker run -d --name fuseki -p 3030:3030 -v /c/data/fuseki:/fuseki stain/jena-fuseki
 ```
 
-#### browse to [localhost:3030](http://localhost:3030) then create a persistent dataset and name it "sask".
-
-##### Username: Admin 
-##### Password :
+## Access Fuseki
+Browse to [localhost:3030](http://localhost:3030) the credentials are are **Admin** and the password you will find the the logs.
 ```
 docker logs fuseki 
 ```
+Login and then create a persistent dataset and name it "sask".
 
 
 
