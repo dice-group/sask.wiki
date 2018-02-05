@@ -5,7 +5,7 @@ docker run -d --name fuseki -p 3030:3030 -v /c/data/fuseki:/fuseki stain/jena-fu
 ```
 
 ## Access Fuseki
-Browse to [localhost:3030](http://localhost:3030) the credentials are are **Admin** and the password you will find the the logs.
+Browse to [localhost:3030](http://localhost:3030) the credentials are are **admin** and the password you will find the the logs.
 ```
 docker logs fuseki 
 ```
