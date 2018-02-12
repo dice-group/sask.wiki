@@ -11,5 +11,16 @@ docker logs fuseki
 ```
 Login and then create a persistent dataset, name it "sask" and select "Persistent"
 
+## Rdf formats supported by Jena
+•	Turtle
+•	N-Triples
+•	NQuads
+•	TriG
+•	JSON-LD
+•	RDF/XML
+•	RDF/JSON
+•	TriX
+•	RDF Binary
+
 
 
