@@ -7,7 +7,7 @@ Docker/Settings/Deamon -> disable "Experimental features"
 
 ## Start docker image with the right ports
 ```
-docker run -it -p 2400:50070 -p 2401:8088 -p 2402:50075 -h localhost sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash -u $(date -u +%m%d%H%M%Y)
+docker run -it -p 2400:50070 -p 2401:8088 -p 50075:50075 -h localhost sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash -u $(date -u +%m%d%H%M%Y)
 ```
 ## Start script
 ```
