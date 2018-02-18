@@ -26,3 +26,4 @@ sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value
 ```
 /usr/local/hadoop/logs
 ```
+[http://localhost:2401/logs/](http://localhost:2401/logs/)
