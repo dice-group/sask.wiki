@@ -22,8 +22,12 @@ sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value
 ```
 /usr/local/hadoop/
 ```
+
 #### Hadoop log directory
 ```
 /usr/local/hadoop/logs
 ```
 Or visit [http://localhost:2401/logs/](http://localhost:2401/logs/).
+
+### Browse the filesystem
+[http://localhost:50070/explorer.html](http://localhost:50070/explorer.html)
