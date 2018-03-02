@@ -31,3 +31,9 @@ Or visit [http://localhost:2401/logs/](http://localhost:2401/logs/).
 
 ### Browse the filesystem
 [http://localhost:50070/explorer.html](http://localhost:50070/explorer.html)
+
+## Sequence diagram
+
+### Upload files
+
+### Download file
