@@ -7,5 +7,4 @@
 | jquery-ui           | UI         | MIT                | https://github.com/jquery/jquery-ui/blob/master/LICENSE.txt                  | 
 | spring-boot         | everywhere | Apache License 2.0 | https://github.com/spring-projects/spring-boot/blob/master/LICENSE.txt       | 
 | spring cloud        | everywhere | Apache License 2.0 | https://github.com/spring-cloud/spring-cloud-netflix/blob/master/LICENSE.txt | 
-| bootstrap-fileinput | UI         | BSD like           | https://github.com/kartik-v/bootstrap-fileinput/blob/master/LICENSE.md       | 
 | bootstrap-menu      | UI         | MIT                | https://github.com/dgoguerra/bootstrap-menu                                  | 
