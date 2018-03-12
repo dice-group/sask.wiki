@@ -1,7 +1,7 @@
 To recognize the task of a microservice, we introduced the microservice type. In this way we can dynamically handle microservices by the type.
 
 ## Config
-In metadata of the `application.yml` of every microservice you can specify the type. In addition to the type, for example, we also enter the friendly name.
+In metadata of the `application.yml` of every microservice you can specify the type. In addition to the type, for example, we also enter the friendly name. The following shows a section of the config file of an extractor.
 
 ```yml
 eureka:
