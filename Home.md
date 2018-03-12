@@ -10,6 +10,7 @@ Port  | Type             | Application
 2224  | Microservice     | Spotlight
 2225  | Microservice     | Cedric
 2226  | Microservice     | OpenIE
+2227  | Microserivce     | Sorookin
 2300  | Microservice     | Repository
 2301  | Microservice     | Executer
 50070 | Web-Interface    | Hadoop Namenode
