@@ -18,19 +18,31 @@ The definition of the workflow datastructure is used to transfer workflows betwe
         {
             "fromConnector":"A",
             "toConnector":"B",
-            "fromOperator":"A_a",
-            "toOperator":"B_a"
+            "fromOperator":"id_1",
+            "toOperator":"id_2"
         }
     ],
     "operators":{
-        "id1":{
+        "id_1":{
             "properties":{
-                "id":"id1",
+                "id":"id_1",
                 "content":"/text.txt",
                 "type":"file",
                 "outputs":{
-                    "out1":{
+                    "A":{
                         "label":"NL"
+                    }
+                }
+            }
+        },
+        "id_2":{
+            "properties":{
+                "id":"id_2",
+                "content":"FRED-MS",
+                "type":"extractor",
+                "input":{
+                    "B":{
+                        "label":"RDF"
                     }
                 }
             }
