@@ -36,6 +36,6 @@ Or visit [http://localhost:2401/logs/](http://localhost:2401/logs/).
 
 ### Upload files
 <p align="center">
-<img src="http://fs5.directupload.net/images/180313/l9kgxnqx.png" width="75%" height="auto">
+<img src="http://fs5.directupload.net/images/180313/l9kgxnqx.png" width="85%" height="auto">
 </p>
 ### Download file
