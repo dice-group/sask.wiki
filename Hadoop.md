@@ -29,7 +29,7 @@ sed -i "6i <property>\n<name>dfs.permissions.enabled</name>\n<value>false</value
 ```
 Or visit [http://localhost:2401/logs/](http://localhost:2401/logs/).
 
-### Browse the filesystem
+### Browse the HDFS System
 [http://localhost:50070/explorer.html](http://localhost:50070/explorer.html)
 
 ## Sequence diagram
