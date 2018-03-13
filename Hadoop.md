@@ -35,8 +35,9 @@ Or visit [http://localhost:2401/logs/](http://localhost:2401/logs/).
 ## Sequence diagram
 
 ### Upload files
+The following diagramm represents the communication between the microservices and the Hadoop Docker image. In this sequence uploads the user a arbitrary number of files.
+  
+
 <p align="center">
 <img src="http://fs1.directupload.net/images/180313/4ceb66mv.jpg" width="100%" height="auto">
 </p>
-
-### Download file
