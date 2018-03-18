@@ -1,4 +1,5 @@
 ## Ports in use
+The following ports are reserved.
 
 Port  | Type             | Application
 ------|------------------|------------
