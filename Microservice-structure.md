@@ -8,7 +8,7 @@ my-ms
 |-- .gitignore
 |-- pom.xml
 `-- src
-    |-- main
+    `-- main
         |-- java
         |   `-- org
         |       `-- dice_research
@@ -20,7 +20,7 @@ my-ms
         |                   -- MyMsService.java
         |-- resources
         |   -- application.yml
-    |-- test
+    `-- test
         |-- java
         |   `-- org
         |       `-- dice_research
