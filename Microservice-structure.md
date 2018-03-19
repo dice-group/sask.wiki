@@ -27,11 +27,10 @@ my-ms
         |           `-- sask
         |               `-- my_ms
 ```
-# MsApplication class #
+### MsApplication.java ###
+This class is responsible to starting the microservice as Eureka client. The following code shows the code with the annotaions.
 
-The following code shows the code with the annotaions to start a microservice as Eureka client.
-
-```
+```java
 @SpringBootApplication
 @EnableDiscoveryClient
 public class MyMsApplication {
@@ -40,3 +39,25 @@ public class MyMsApplication {
 	}
 }
 ```
+
+### REST controller ###
+
+The controller class provides a REST interface for other microservices and web applications. This class should just take incoming requests and prepare they.
+
+```java
+@RestController
+public class MyMsController {
+
+   private Logger logger = Logger.getLogger(MyMsController.class.getName());
+
+   @RequestMapping(value = "/foo")
+   public boolean foo(String x) {
+       logger.info(myMs foo() invoked)
+       ...
+   }
+}
+
+### Service class ###
+
+The service class implements the methods of the IService interface. This methods should include the real logic of the microservice. In our project is a typical example forwarding of data.
+
