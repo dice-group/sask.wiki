@@ -56,7 +56,7 @@ public class MyMsController {
        ...
    }
 }
-
+```
 ### Service class ###
 
 The service class implements the methods of the IService interface. This methods should include the real logic of the microservice. In our project is a typical example forwarding of data.
