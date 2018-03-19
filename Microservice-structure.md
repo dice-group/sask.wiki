@@ -13,12 +13,12 @@ my-ms
        |       `-- dice_research
        |           `-- sask
        |               `-- my_ms
-       |                   `-- MyMsApplication.java
-       |                       `-- MyMsController.java
-       |                           `-- IMyMsService.java
-       |                               `-- MyMsService.java
+       |                   -- MyMsApplication.java
+       |                   -- MyMsController.java
+       |                   -- IMyMsService.java
+       |                   -- MyMsService.java
        |-- resources
-       |   `-- application.yml
+       |   -- application.yml
     |-- test
        |-- java
        |   `-- org
