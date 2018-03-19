@@ -1,1 +1,1 @@
-In this 
+In this page we introduce the microservice structure. This includes the folder, package and class structure.
