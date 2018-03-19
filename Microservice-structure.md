@@ -25,6 +25,5 @@ my-ms
        |       `-- dice_research
        |           `-- sask
        |               `-- my_ms
-       |                   `-- test 
 ```
  
