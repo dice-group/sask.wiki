@@ -8,3 +8,10 @@ Here are a few example sentences for extraction.
 
 #### Cedric
 - ```Barack Obama is married to Michelle Obama.```
+
+#### Fred
+- ```Miles Davis was an american jazz musician.```
+- ```A wind instrument is a musical instrument that contains some type of resonator.```
+- ```Every brass instrument is a musical instrument whose sound is produced by sympathetic vibration of air in a tubular resonator in sympathy with the vibration of the player's lips.```
+- ```President Barack Obama and European Union leaders huddled in Washington amid growing fears over the future of the euro, which closed greater than 1.3 dollars.```
+- ```The New York Times reported that John McCarthy died. He invented the programming language LISP.```
