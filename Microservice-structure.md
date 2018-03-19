@@ -27,7 +27,7 @@ my-ms
         |           `-- sask
         |               `-- my_ms
 ```
-### MsApplication.java ###
+### MsApplication ###
 This class is responsible to starting the microservice as Eureka client. The following code shows the code with the annotaions.
 
 ```java
@@ -61,3 +61,6 @@ public class MyMsController {
 
 The service class implements the methods of the IService interface. This methods should include the real logic of the microservice. In our project is a typical example forwarding of data.
 
+### Application.yml ###
+
+This config file is descripted in page "Microservice type"
