@@ -1,4 +1,4 @@
-In this page we introduce the microservice structure. This includes the folder, package and class structure.
+In this page we introduce the microservice structure. This includes the folder, package and class structure. For the following descriptions we are using the fictional microservice: my-ms
 
 ## Project structure ##
 Our microservices are maven projects with the following structure:
@@ -27,7 +27,7 @@ my-ms
         |           `-- sask
         |               `-- my_ms
 ```
-## MsApplication class ##
+# MsApplication class #
 
 The following code shows the code with the annotaions to start a microservice as Eureka client.
 
