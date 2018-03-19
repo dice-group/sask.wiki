@@ -34,9 +34,9 @@ The following code shows the code with the annotaions to start a microservice as
 ```
 @SpringBootApplication
 @EnableDiscoveryClient
-public class DiscoveryClientApplication {
+public class MyMsApplication {
 	public static void main(String[] args) {
-		SpringApplication.run(DiscoveryClientApplication.class, args);
+		SpringApplication.run(MyMsApplication.class, args);
 	}
 }
 ```
