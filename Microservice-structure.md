@@ -9,23 +9,23 @@ my-ms
 |-- pom.xml
 `-- src
     |-- main
-       |-- java
-       |   `-- org
-       |       `-- dice_research
-       |           `-- sask
-       |               `-- my_ms
-       |                   -- MyMsApplication.java
-       |                   -- MyMsController.java
-       |                   -- IMyMsService.java
-       |                   -- MyMsService.java
-       |-- resources
-       |   -- application.yml
+        |-- java
+        |   `-- org
+        |       `-- dice_research
+        |           `-- sask
+        |               `-- my_ms
+        |                   -- MyMsApplication.java
+        |                   -- MyMsController.java
+        |                   -- IMyMsService.java
+        |                   -- MyMsService.java
+        |-- resources
+        |   -- application.yml
     |-- test
-       |-- java
-       |   `-- org
-       |       `-- dice_research
-       |           `-- sask
-       |               `-- my_ms
+        |-- java
+        |   `-- org
+        |       `-- dice_research
+        |           `-- sask
+        |               `-- my_ms
 ```
 ## MsApplication class ##
 
