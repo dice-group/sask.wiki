@@ -2,9 +2,6 @@
 ```
 docker pull sequenceiq/hadoop-docker:2.7.0
 ```
-## Docker Settings
-Docker/Settings/Deamon -> disable "Experimental features"
-
 ## Start docker image with the right ports
 ```
 docker run -it -p 50070:50070 -p 50075:50075 -p 2401:8088 -h localhost sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash -u $(date -u +%m%d%H%M%Y)
