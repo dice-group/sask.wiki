@@ -8,6 +8,8 @@ Here are a few example sentences for extraction.
 
 #### Cedric
 - ```Barack Obama is married to Michelle Obama.```
+- ```Tony Hall leads the BBC.```
+- ```Xi Jinping is the president of China.```
 
 #### Fred
 - ```Miles Davis was an american jazz musician.```
