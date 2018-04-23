@@ -7,7 +7,7 @@ Port  | Type             | Application
 2222  | Microservice     | FOX
 2223  | Microservice     | Fred
 2224  | Microservice     | Spotlight
-2225  | Microservice     | Cedric
+2225  | Microservice     | [[Cedric]]
 2226  | Microservice     | OpenIE
 2227  | Microserivce     | Sorookin
 2300  | Microservice     | [[Repository]]
