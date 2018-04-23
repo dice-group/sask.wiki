@@ -1,7 +1,7 @@
 In general a workflow is a graph consists of operators as nodes and links as connection between the operators. The definition of the workflow datastructure is used to transfer workflows between the components. We would like to use a simplified version in the first development stage and later use a more complex version. It consists of a triple of the identifier of data source, extractor and target graph. 
 
 ## Simple example
-This extrample of a workflow contains three operators (`data`, `extractor`, `targetgraph`) and two links (`data -> extractor -> targetgraph`) between them. This format is restricted to three operators. The data node is start of the workflow and the targetgraph is the end.
+This example of a workflow contains three operators (`data`, `extractor`, `targetgraph`) and two links (`data -> extractor -> targetgraph`) between them. This format is restricted to three operators. The data node is start of the workflow and the targetgraph is the end.
 ```json
 {
     "data" : "file",
