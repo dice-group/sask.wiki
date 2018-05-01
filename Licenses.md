@@ -1,5 +1,6 @@
 | Lib                 | Used in    | License            | Link                                                                          
 |---------------------|------------|--------------------|------------------------------------------------------------------------------| 
+| Jasmine             | UI         | Apache License 2.0 | http://searls.github.io/jasmine-maven-plugin/license.html |
 | Jquery              | UI         | MIT                | https://jquery.org/license/                                                  | 
 | bootstrap-treeview  | UI         | Apache License 2.0 | https://github.com/jonmiles/bootstrap-treeview/blob/master/LICENSE           | 
 | bootstrap           | UI         | MIT                | https://github.com/twbs/bootstrap/blob/master/LICENSE                        | 
