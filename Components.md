@@ -20,6 +20,10 @@ Port  | Type             | Application
 3031  | Microservice     | DB
 9090  | Microservice     | Webclient
 9191  | Microservice     | Chatbot
+5601  | Web-Interface    | Kibana
+9200  | Web-Interface    | Elasticsearch
+9600  | Web-Interface    | Logstash
+9601  | Microservice     | Exception Hanlding
 
 ### Structure
 The microservice structure currently without generalized extractor interface. The general internal structure of a microservice is explained in [[Microservice structure]]
