@@ -10,6 +10,7 @@ Port  | Type             | Application
 2225  | Microservice     | [[Cedric]]
 2226  | Microservice     | OpenIE
 2227  | Microserivce     | Sorookin
+2228  | Microserivce     | TAIPAN
 2300  | Microservice     | [[Repository]]
 2400  | Microservice     | Ensemble
 2500  | Microservice     | [[Executer]]
