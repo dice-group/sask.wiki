@@ -2,6 +2,7 @@
 
 | Work package Name | Intelligent Data Assistant |
 | -------------    |:-------------:| 
+| ID               | 1 | 
 | Summary          | right-aligned | 
 | Start Date       | centered      |   
 | End Date         | centered      |   
