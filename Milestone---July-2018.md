@@ -1,4 +1,12 @@
 # Extraction group
+| Work package Name | Use Case - Panama Papers |
+| ----------------- | ----------------- | 
+| ID                | 0 | 
+| Summary           | In this use case, we will explore the panama paper files (https://www.kaggle.com/zusmani/paradisepanamapapers), transform them to RDF and investigate the Knowledge Graph content via keyword search and question answering as well as via visualisations/ml-techniques through our intelligent data assistant.  | 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |  
+| Tasks             | Task 0.0 SASK should be able to load, transform and analyze the panama papers.<br> Task 0.1 SASK should be able to visualize simple connections such as how many company owners come from which country. <br> Task 0.2 SASK should be able to answer questions such as "Who own company XYZ?" <br> Task 0.3 SASK should be able to find "company owned by DAVID, RONALD".  <br> Task 0.4 SASK should support finding a british actor owning companies on the bahamas via the intelligent data assistant. <br> Task 0.5 SASK should be able to find similar companies to a given on via the intelligent data assistant.  |   
+| Deliverable       | Deliverable 0 - A working demo of the aforementioned tasks which feels natural. |
 
 | Work package Name | Complex workflows |
 | ----------------- | ----------------- | 
