@@ -46,4 +46,11 @@
 | Tasks             | Task 5.1 (Lead: Nilanjan, Participants: Kevin) Display database content in the UI |   
 | Deliverable       | Deliverable 5.1 (Task 5.1, Lead: Nilanjan, Due Date: 2018-07-16 Type: Software in Master) |
 
-# the next group
+| Work package Name | Auto Index Refinements|
+| ----------------- | ----------------- | 
+| ID                | 6 | 
+| Summary           |Auto Index should be highly customizable from both configuration and Rest interfaces, Close pending issues| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Prashanth, Participants: Idrees) Customize Labels , Add Unit tests , Single Surface form and other bug fixes|   
+| Deliverable       |  Due Date: 2018-07-16 Type: Software in Master which is very highly flexible and customisable) |
