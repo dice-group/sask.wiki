@@ -54,3 +54,12 @@
 | End Date          | 2018-07-16 |   
 | Tasks             |  (Lead: Prashanth, Participants: Idrees) Customize Labels , Add Unit tests , Single Surface form and other bug fixes|   
 | Deliverable       |  Due Date: 2018-07-16 Type: Software in Master which is very highly flexible and customisable) |
+
+| Work package Name | Intent Classification|
+| ----------------- | ----------------- | 
+| ID                | 7 | 
+| Summary           |Weka tool must be able to predict which component to delegate the query to| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Divya) 1. Add Weka Code which predicts from a training set 2. Incorporate feedback|   
+| Deliverable       |  Due Date: 2018-07-16 Type: Software in Master  |
