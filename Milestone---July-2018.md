@@ -71,3 +71,12 @@
 | End Date          | 2018-07-16 |   
 | Tasks             |  (Lead: Divya) 1. Add Weka Code which predicts from a training set 2. Incorporate feedback|   
 | Deliverable       |  Due Date: 2018-07-16 Type: Software in Master  |
+
+| Work package Name | Deployment of Chatbot SASK Component|
+| ----------------- | ----------------- | 
+| ID                | 8 | 
+| Summary           |Come up with a generic framework for deployment of Chatbot microservices| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Guru) 1. Dockerize the miroservices 2. Write a ansible playbook deploying the chatbot related microservices  |   
+| Deliverable       |  Due Date: 2018-07-16 Type: DevOps software in Master  |
