@@ -48,7 +48,7 @@
 | Work package Name | Visualize the database content |
 | ----------------- | ----------------- | 
 | ID                | 5 | 
-| Summary           | The user should be able to display database content as graph in the UI | 
+| Summary           | The user should be able to display database content as graph and table in the UI | 
 | Start Date        | 2018-04-23 |   
 | End Date          | 2018-07-16 |   
 | Tasks             | Task 5.1 (Lead: Nilanjan, Participants: Kevin) Display database content in the UI |   
