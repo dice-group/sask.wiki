@@ -69,7 +69,7 @@
 | Summary           |Weka tool must be able to predict which component to delegate the query to| 
 | Start Date        | 2018-04-23 |   
 | End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Divya) 1. Add Weka Code which predicts from a training set 2. Incorporate feedback|   
+| Tasks             |  (Lead: Divya) 1. Add Weka Code which predicts classification from a training set 2. Incorporate user feedback to improve future predictions|   
 | Deliverable       |  Due Date: 2018-07-16 Type: Software in Master  |
 
 | Work package Name | Deployment of Chatbot SASK Component|
