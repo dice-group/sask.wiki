@@ -60,7 +60,7 @@
 | Summary           |Auto Index should be highly customizable from both configuration and Rest interfaces, Close pending issues| 
 | Start Date        | 2018-04-23 |   
 | End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Prashanth, Participants: Idrees) Customize Labels , Add Unit tests , Single Surface form and other bug fixes|   
+| Tasks             |  Task1: (Lead: Prashanth, Participants: Idrees) Customize Labels , Add Unit tests , Single Surface form and other bug fixes Task2: (Lead: Idrees) Quality Improvement(Codacy/Better Code) and Unit test coverage|   
 | Deliverable       |  Due Date: 2018-07-16 Type: Software in Master which is very highly flexible and customisable) |
 
 | Work package Name | Intent Classification|
