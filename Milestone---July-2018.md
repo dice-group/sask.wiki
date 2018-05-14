@@ -39,11 +39,11 @@
 | Work package Name | Ensemble learning |
 | ----------------- | ----------------- | 
 | ID                | 4 | 
-| Summary           |  | 
-| Start Date        |  |   
-| End Date          |  |   
-| Tasks             |  |   
-| Deliverable       |  |
+| Summary           |  To extract data from training data To implement ensemble learning to predict which extractor fit  | 
+| Start Date        |  2018-04-23 |   
+| End Date          |  2018-07-16 |   
+| Tasks             |  Task( 4.1 Lead: Harsh, Participant : Kevin) To extract data from training data <br> Task( 4.2 Lead: Harsh, Participant : Kevin) To implement ensemble learning version for testing <br> Task( 4.3 Lead: Harsh, Participant : Kevin) To integrate into system |
+| Deliverable       |   Deliverable 4.1 (Task 4.1, Lead: Harsh, ,Due Date: 2018-07-16, Type: Document)Extracted Data <br>Deliverable 4.2 (Task 4.2, Lead: Harsh, Due Date: 2018-07-16, Type: Software) Ensemble Learning Software <br>Deliverable 4.3(Task 4.3, Lead: Harsh,Due Date: 2018-07-16, Type: Software in Master)Ensemble Learning implemented in our software |
 
 | Work package Name | Visualize the database content |
 | ----------------- | ----------------- | 
