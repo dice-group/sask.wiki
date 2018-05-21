@@ -99,11 +99,20 @@
 | Tasks             |  (Lead: Faisal) 1. Merging the Panama Papers CSV files into a combined feature vectors file. |   
 | Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
 
-| Work package Name |  Panama Paper CSV |
+| Work package Name |  Jupyter Kernel Gateway|
 | ----------------- | ----------------- | 
 | ID                | 11 | 
-| Summary           |Merging Panama Papers CSV Files| 
+| Summary           |Configuring a Jupyter Kernel Gateway| 
 | Start Date        | 2018-04-23 |   
 | End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Faisal) 1. Merging the Panama Papers CSV files into a combined feature vectors file. |   
+| Tasks             |  (Lead: Nikit) 1. Setting up methods on Java for api calls to Jupyter Kernel Gateway. Designed in a way where user can create/end sessions and execute python code snippets |   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Dataset loading and Splitting |
+| ----------------- | ----------------- | 
+| ID                | 12 | 
+| Summary           |Loading and Splitting the dataset on Jupyter| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Aditya Bhat ) 1. Writing code snippets for loading and splitting the dataset as per user's input. Also, creating code snippets to assist user in handling missing/null values by removing/imputing values|   
 | Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
