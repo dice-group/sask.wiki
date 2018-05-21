@@ -116,3 +116,66 @@
 | End Date          | 2018-07-16 |   
 | Tasks             |  (Lead: Aditya Bhat ) 1. Writing code snippets for loading and splitting the dataset as per user's input. Also, creating code snippets to assist user in handling missing/null values by removing/imputing values|   
 | Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name | Implementing visualization |
+| ----------------- | ----------------- | 
+| ID                | 14 | 
+| Summary           |Implementing visualization| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Nikit ) 1. Making a list of suggested Visualizations -> Code snippets to fetch required parameters from dataset in Jupyter -> Forwarding the parameters to GUI|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name | Feature Engineering |
+| ----------------- | ----------------- | 
+| ID                | 15 | 
+| Summary           |Feature Engineering| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Aditya Bhat, Participants: Nikit ) 1. Analysis/Engineering of features using algorithms such as PCA|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Cluster Algorithm Code snippets |
+| ----------------- | ----------------- | 
+| ID                | 16 | 
+| Summary           |Cluster Algorithm Code snippets| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Aditya Bhat, Participants: Anu ) 1. Creation of code snippets for clustering algorithms|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Cross Validation Code snippet |
+| ----------------- | ----------------- | 
+| ID                | 17 | 
+| Summary           |Cross Validation Code snippet| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Faisal ) 1. Creation of code snippets for Cross Validation algorithms|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Inter-Task communication handling |
+| ----------------- | ----------------- | 
+| ID                | 18 | 
+| Summary           |Inter-Task communication handling| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Nikit ) 1. Making a list of requirements/output of each task and ensuring smooth transition between the workflow steps, discussing the solutions and resolution of conflicts between tasks|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Rivescript Storyboard creation |
+| ----------------- | ----------------- | 
+| ID                | 19 | 
+| Summary           |Rivescript Storyboard creation| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Anu, Participants: Aditya Bhat ) 1. Communicating responsible person of each task and collecting the requirements for the creation of Rivescript storyboard|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name | Handle SASK Workflow |
+| ----------------- | ----------------- | 
+| ID                | 20 | 
+| Summary           |Handle SASK Workflow| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Juzer ) 1. Handling the workflow from Intelligent Data Assistant to the related modules|   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
