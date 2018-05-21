@@ -80,3 +80,30 @@
 | End Date          | 2018-07-16 |   
 | Tasks             |  (Lead: Guru) 1. Dockerize the miroservices 2. Write a ansible playbook deploying the chatbot related microservices  |   
 | Deliverable       |  Due Date: 2018-07-16 Type: DevOps software in Master  |
+
+| Work package Name |  Scikit data dump |
+| ----------------- | ----------------- | 
+| ID                | 9 | 
+| Summary           |Processing  Scikit data dump (Clustering)| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Anu, , Participants: Faisal) 1. Checking the Scikit documentation for clustering algorithms (approved algos by Ricardo and Rricha) -> Verifying Algorithm details with https://github.com/dice-group/Data-Science-Chatbot/blob/master/scrapedResults.json -> Creating Rivescript patterns |   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Panama Paper CSV |
+| ----------------- | ----------------- | 
+| ID                | 10 | 
+| Summary           |Merging Panama Papers CSV Files| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Faisal) 1. Merging the Panama Papers CSV files into a combined feature vectors file. |   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+
+| Work package Name |  Panama Paper CSV |
+| ----------------- | ----------------- | 
+| ID                | 11 | 
+| Summary           |Merging Panama Papers CSV Files| 
+| Start Date        | 2018-04-23 |   
+| End Date          | 2018-07-16 |   
+| Tasks             |  (Lead: Faisal) 1. Merging the Panama Papers CSV files into a combined feature vectors file. |   
+| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
