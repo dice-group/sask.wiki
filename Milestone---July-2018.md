@@ -81,101 +81,84 @@
 | Tasks             |  (Lead: Guru) 1. Dockerize the miroservices 2. Write a ansible playbook deploying the chatbot related microservices  |   
 | Deliverable       |  Due Date: 2018-07-16 Type: DevOps software in Master  |
 
-| Work package Name |  Scikit data dump |
+| Work package Name |  CSV Files Merger |
 | ----------------- | ----------------- | 
 | ID                | 9 | 
-| Summary           |Processing  Scikit data dump (Clustering)| 
+| Summary           |Python/Java based logic to merge multiple csv files together to support visualization/clustering algorithms| 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Anu, , Participants: Faisal) 1. Checking the Scikit documentation for clustering algorithms (approved algos by Ricardo and Rricha) -> Verifying Algorithm details with https://github.com/dice-group/Data-Science-Chatbot/blob/master/scrapedResults.json -> Creating Rivescript patterns |   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-01 |   
+| Tasks             |  (Lead: Faisal) <br>1. Going through the Panama Papers CSV files to look for common issues while merging. <br>2. Writing logic to merge and store multiple files. |   
+| Deliverable       |  Due Date: 2018-06-01 Type:  Software in Master  |
 
-| Work package Name |  Panama Paper CSV |
+| Work package Name |  Missing/Null Values Identifier + Handler |
 | ----------------- | ----------------- | 
 | ID                | 10 | 
-| Summary           |Merging Panama Papers CSV Files| 
+| Summary           |Python based logic to identify missing value in a given csv file and perform mean/median/substitution operations on the missing feature values | 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Faisal) 1. Merging the Panama Papers CSV files into a combined feature vectors file. |   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
-
-| Work package Name |  Jupyter Kernel Gateway|
-| ----------------- | ----------------- | 
-| ID                | 11 | 
-| Summary           |Configuring a Jupyter Kernel Gateway| 
-| Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Nikit) 1. Setting up methods on Java for api calls to Jupyter Kernel Gateway. Designed in a way where user can create/end sessions and execute python code snippets |   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
-
-| Work package Name |  Dataset loading and Splitting |
-| ----------------- | ----------------- | 
-| ID                | 12 | 
-| Summary           |Loading and Splitting the dataset on Jupyter| 
-| Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Aditya Bhat ) 1. Writing code snippets for loading and splitting the dataset as per user's input. Also, creating code snippets to assist user in handling missing/null values by removing/imputing values|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-01 |   
+| Tasks             |  (Lead: Aditya)<br>1. Logic to identify missing value for given csv and feature.<br>2. To perform mean/median/substitution operations on the given file and feature. |   
+| Deliverable       |  Due Date: 2018-06-01 Type:  Software in Master  |
 
 | Work package Name | Implementing visualization |
 | ----------------- | ----------------- | 
-| ID                | 14 | 
+| ID                | 11 | 
 | Summary           |Implementing visualization| 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Nikit ) 1. Making a list of suggested Visualizations -> Code snippets to fetch required parameters from dataset in Jupyter -> Forwarding the parameters to GUI|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
-
-| Work package Name | Feature Engineering |
-| ----------------- | ----------------- | 
-| ID                | 15 | 
-| Summary           |Feature Engineering| 
-| Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Aditya Bhat, Participants: Nikit ) 1. Analysis/Engineering of features using algorithms such as PCA|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-01 |   
+| Tasks             |  (Lead: Nikit )<br>1. Writing code snippets in Python to generate the required data in Json format for Visualization (Bar Graphs/Spring Loaded Graphs).<br>2. Passing the data to GUI and displaying the visualization using D3js.|   
+| Deliverable       |  Due Date: 2018-06-01 Type:  Software in Master  |
 
 | Work package Name |  Cluster Algorithm Code snippets |
 | ----------------- | ----------------- | 
-| ID                | 16 | 
+| ID                | 12 | 
 | Summary           |Cluster Algorithm Code snippets| 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Aditya Bhat, Participants: Anu ) 1. Creation of code snippets for clustering algorithms|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-01 |   
+| Tasks             |  (Lead: Anu )<br>1. Going through list of Clustering algorithms in scikit data dump.<br>2. Creation of a Python based code snippet to execute the given clustering algorithm alongwith the provided parameters.|   
+| Deliverable       |  Due Date: 2018-06-01 Type:  Software in Master  |
 
-| Work package Name |  Cross Validation Code snippet |
+| Work package Name |  Jupyter Kernel Gateway|
 | ----------------- | ----------------- | 
-| ID                | 17 | 
-| Summary           |Cross Validation Code snippet| 
-| Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Faisal ) 1. Creation of code snippets for Cross Validation algorithms|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| ID                | 13 | 
+| Summary           |Configuring a Jupyter Kernel Gateway| 
+| Start Date        | 2018-06-03 |   
+| End Date          | 2018-06-08 |   
+| Tasks             |  (Lead: Nikit)<br>1. Setting up methods on Java for api calls to Jupyter Kernel Gateway. Designed in a way where user can create/end sessions and execute python code snippets |   
+| Deliverable       |  Due Date: 2018-06-08 Type:  Software in Master  |
 
 | Work package Name |  Inter-Task communication handling |
 | ----------------- | ----------------- | 
-| ID                | 18 | 
-| Summary           |Inter-Task communication handling| 
+| ID                | 14 | 
+| Summary           |Inter-Task communication handling | 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Nikit ) 1. Making a list of requirements/output of each task and ensuring smooth transition between the workflow steps, discussing the solutions and resolution of conflicts between tasks|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-22 |   
+| Tasks             |  (Lead: Nikit )<br>1. Making a list of requirements/output of each task and ensuring smooth transition between the workflow steps, discussing the solutions and resolution of conflicts between tasks|   
+| Deliverable       |  Due Date: 2018-06-22 Type:  Software in Master  |
 
 | Work package Name |  Rivescript Storyboard creation |
 | ----------------- | ----------------- | 
-| ID                | 19 | 
+| ID                | 15 | 
 | Summary           |Rivescript Storyboard creation| 
-| Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Anu, Participants: Aditya Bhat ) 1. Communicating responsible person of each task and collecting the requirements for the creation of Rivescript storyboard|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| Start Date        | 2018-06-03 |   
+| End Date          | 2018-06-22 |   
+| Tasks             |  (Lead: Juzer, Participants: Anu, Aditya Bhat, Faisal, Nikit )<br>1. Communicating responsible person of each task and collecting the requirements for the creation of Rivescript storyboard|   
+| Deliverable       |  Due Date: 2018-06-22 Type:  Software in Master  |
+
+| Work package Name |  Integration of Components|
+| ----------------- | ----------------- | 
+| ID                | 16 | 
+| Summary           |Integration of the components for Data Science Workflow to create a working prototype.| 
+| Start Date        | 2018-06-22 |   
+| End Date          | 2018-07-06 |   
+| Tasks             |  (Lead: Nikit, Participants: Anu, Aditya Bhat, Faisal, Juzer )<br>1. Integrating the Storyboard Narrative and Code Snippets into a single working prototype. |   
+| Deliverable       |  Due Date: 2018-07-06 Type:  Software in Master  |
 
 | Work package Name | Handle SASK Workflow |
 | ----------------- | ----------------- | 
-| ID                | 20 | 
+| ID                | 17 | 
 | Summary           |Handle SASK Workflow| 
 | Start Date        | 2018-04-23 |   
-| End Date          | 2018-07-16 |   
-| Tasks             |  (Lead: Juzer ) 1. Handling the workflow from Intelligent Data Assistant to the related modules|   
-| Deliverable       |  Due Date: 2018-07-16 Type:  Software in Master  |
+| End Date          | 2018-06-22 |   
+| Tasks             |  (Lead: Juzer )<br>1. Handling the workflow from Intelligent Data Assistant to the related modules|   
+| Deliverable       |  Due Date: 2018-06-22 Type:  Software in Master  |
+
