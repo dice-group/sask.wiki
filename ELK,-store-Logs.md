@@ -12,8 +12,7 @@ docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/
 Logstash
 docker run -h docker.elastic.co/logstash/logstash:6.0.1 --name logstash --link elasticsearch:elasticsearch -it --rm -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
 ```
-### Logstash configuration file
-```
+Logstash configuration file
 Create logstass.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 
 input {
