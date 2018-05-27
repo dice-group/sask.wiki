@@ -162,3 +162,12 @@
 | Tasks             |  (Lead: Juzer )<br>1. Handling the workflow from Intelligent Data Assistant to the related modules|   
 | Deliverable       |  Due Date: 2018-06-22 Type:  Software in Master  |
 
+| Work package Name | Study SurniaQA and create tasks |
+| ----------------- | ----------------- | 
+| ID                | 17 | 
+| Summary           |Study existing code and groom next development tasks| 
+| Start Date        | 2018-05-28 |   
+| End Date          | 2018-06-05 |   
+| Tasks             |  (1. Set up development environment and clone SurniaQA repo (Sajjad & Nesara)|   
+| Deliverable       |  Due Date: 2018-06-05 Type:  Tasks on trello/git for next development cycle  |
+
