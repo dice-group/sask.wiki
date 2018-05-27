@@ -4,7 +4,7 @@ Download image, start and run Elasticsearch Kibana and Logstash docker container
 Elasticsearch
 docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
 ```
-
+```
 Kibana
 
 docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
