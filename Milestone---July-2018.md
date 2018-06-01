@@ -1,11 +1,11 @@
 # Extraction group
-| Work package Name | Use Case - Panama Papers |
+| Work package Name | Use Case - QALD 7 multilingual train dataset |
 | ----------------- | ----------------- | 
 | ID                | 0 | 
-| Summary           | In this use case, we will explore the panama paper files (https://www.kaggle.com/zusmani/paradisepanamapapers), transform them to RDF and investigate the Knowledge Graph content via keyword search and question answering as well as via visualisations/ml-techniques through our intelligent data assistant.  | 
-| Start Date        | 2018-04-23 |   
+| Summary           | In this use case, the user of SASK will be able to explore the QALD 7 dataset (https://github.com/ag-sc/QALD/blob/master/7/data/qald-7-train-multilingual.json). The extraction components should be able to create an own KB (QALD-KB) from the abstracts attached to each resource (http://dbpedia.org/resource/XYZ) in the QALD 7 dataset. The QA and keyword search approaches should be able to work over the QALD-KB and be able to answer >10% of the queries in QALD 7. The Intelligent Data Assisstant should be able to use the property-object information from the QALD-KB to cluster the entities. | 
+| Start Date        | 2018-06-05 |   
 | End Date          | 2018-07-16 |  
-| Tasks             | Task 0.0 SASK should be able to load, transform and analyze the panama papers.<br> Task 0.1 SASK should be able to visualize simple connections such as how many company owners come from which country. <br> Task 0.2 SASK should be able to answer questions such as "Who own company XYZ?" <br> Task 0.3 SASK should be able to find "company owned by DAVID, RONALD".  <br> Task 0.4 SASK should support finding a british actor owning companies on the bahamas via the intelligent data assistant. <br> Task 0.5 SASK should be able to find similar companies to a given on via the intelligent data assistant.  |   
+| Tasks             | Task 0.0 SASK should be able to load and extract RDF via ensemble learning from the QALD 7 entity abstracts. Therefore a corpus of abstracts should be created from the list of all resources in QALD 7 (via one SPARQL query).<br> Task 0.1 SASK should be able to answer questions such as "What is the capital of Cameroon? <br> Task 0.2 SASK should be able to visualize simple connections such as which cities share the same country. <br> Task 0.3 SASK should be able to answer keyword queries "movies, directed, Francis Ford Coppola".  <br> Task 0.4 SASK should be able to create a table from certain entities and the properties they have. <br> Task 0.5 SASK should be able to cluster all places via the intelligent data assistant. <br>   |   
 | Deliverable       | Deliverable 0 - A working demo of the aforementioned tasks which feels natural. |
 
 | Work package Name | Complex workflows |
