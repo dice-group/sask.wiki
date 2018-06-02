@@ -15,7 +15,6 @@ docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logs
 ### Logstash configuration file:
 Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 ```
-```
 input {
       file {
          path =>  "/logs/*.log" 
@@ -25,6 +24,7 @@ output {
          elasticsearch {hosts => [ "elasticsearch:9200" ]
  }
 }
+```
 
 ### Logback configuration file:
 For each microservice define a Logback-spring.xml file with the following content then store it in resources. Replace "The name of Microservice" with microservice name.
