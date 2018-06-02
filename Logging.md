@@ -2,26 +2,71 @@
 Download image, start and run Elasticsearch Kibana and Logstash docker containers with the specific ports. The order of running them is important :
 ```
 Elasticsearch
-docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
-```
-```
-Kibana
 docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
 ```
 ```
+Kibana
+docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
+```
+```
 Logstash
-docker run -h docker.elastic.co/logstash/logstash:6.0.1 --name logstash --link elasticsearch:elasticsearch -it --rm -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
+docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v c:/logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
 ```
 ### Logstash configuration file:
 Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 
 input {
-       stdin {}
+
+  file {
+    path =>  "/logs/*.log" 
+  }
+ } 
+output {
+    
+         elasticsearch {hosts => [ "elasticsearch:9200" ]
+ }
 }
- 
-output { 
-         elasticsearch {hosts => [ "elasticsearch:9200" ]}
-}
+
+### Logback configuration file:
+For each microservice define a Logback-spring.xml file with the following content then store it in resources. Replace "The name of Microservic" with microservice name
+
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true">
+
+    <property name="DEV_HOME" value="logging"/>
+    <appender name="consoleAppender" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <charset>UTF-8</charset>
+            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} "serviceName": "The name of Microservice" [%C] [%thread] %-5level %logger{36} - %msg%n</Pattern>
+        </encoder>
+    </appender>
+
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${DEV_HOME}/The name of Microservice.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <!-- daily rollover. -->
+            <fileNamePattern>${DEV_HOME}/archived/The name of Microservice.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+
+            <timeBasedFileNamingAndTriggeringPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+                <maxFileSize>10MB</maxFileSize>
+            </timeBasedFileNamingAndTriggeringPolicy>
+            <!-- keep 7 days' worth of history -->
+            <maxHistory>7</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <charset>UTF-8</charset>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} "serviceName": "The name of Microservice" [%C] [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="WARN">
+        <appender-ref ref="FILE"/>
+    </root>
+    <root level="WARN">
+        <appender-ref ref="consoleAppender" />
+    </root>
+</configuration>
 
 
 
