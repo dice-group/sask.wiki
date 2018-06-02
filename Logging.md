@@ -16,13 +16,11 @@ docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logs
 Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 
 input {
-
-  file {
-    path =>  "/logs/*.log" 
+      file {
+         path =>  "/logs/*.log" 
   }
  } 
 output {
-    
          elasticsearch {hosts => [ "elasticsearch:9200" ]
  }
 }
