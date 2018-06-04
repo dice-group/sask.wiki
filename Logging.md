@@ -29,6 +29,7 @@ output {
 ### Logback configuration file:
 For each microservice define a Logback-spring.xml file with the following content then store it in resources. Replace "The name of Microservice" with microservice name.
 
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration scan="true">
     <property name="DEV_HOME" value="logging"/>
@@ -65,6 +66,6 @@ For each microservice define a Logback-spring.xml file with the following conten
         <appender-ref ref="consoleAppender" />
     </root>
 </configuration>
-
+```
 
 
