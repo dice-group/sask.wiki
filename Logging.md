@@ -31,7 +31,6 @@ For each microservice define a Logback-spring.xml file with the following conten
 
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration scan="true">
-
     <property name="DEV_HOME" value="logging"/>
     <appender name="consoleAppender" class="ch.qos.logback.core.ConsoleAppender">
         <encoder>
