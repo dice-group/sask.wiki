@@ -1,5 +1,5 @@
 ## Download and install
-Download image, start and run Elasticsearch Kibana and Logstash docker containers with the specific ports. The order of running them is important :
+Download image, start and run Elasticsearch Kibana and Logstash docker containers. The order of running them is important :
 ```
 Elasticsearch
 docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
