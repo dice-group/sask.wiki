@@ -8,10 +8,6 @@ docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/
 Kibana
 docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
 ```
-```
-Logstash
-docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v c:/logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
-```
 ### Logstash configuration file:
 Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 ```
@@ -25,7 +21,10 @@ output {
  }
 }
 ```
-
+```
+Logstash
+docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v c:/logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
+```
 ### Logback configuration file:
 For each microservice define a Logback-spring.xml file with the following content then store it in resources. Replace "The name of Microservice" with microservice name.
 
