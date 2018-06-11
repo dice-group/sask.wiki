@@ -1,5 +1,6 @@
 ## Download and install
 Download image, start and run docker container with the right port. To store fuseki data in a specified location on the host (e.g. for disk space), specify it using -v :
+
 Download:
 ```
 docker pull stain/jena-fuseki:3.4.0
