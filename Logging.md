@@ -12,13 +12,26 @@ docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d dock
 Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
 ```
 input {
-      file {
-         path =>  "/logs/*.log" 
+  file {
+    path =>  "/logs/*.log" 
+    type => logs		
   }
- } 
+ }
+
+filter {
+    grok {
+      match => { "message" => "\A%{TIMESTAMP_ISO8601:timestamp}\s+%{LOGLEVEL:loglevel}\s+%{NOTSPACE:thread}"}
+      overwrite => [ "message" ]
+    }
+ date {
+    match => [ "timestamp" , "dd/MMM/yyyy:HH:mm:ss Z" ]
+  }
+}
+ 
 output {
          elasticsearch {hosts => [ "elasticsearch:9200" ]
- }
+		  index => "micro-%{servicename}"
+	   }
 }
 ```
 ```
@@ -35,7 +48,7 @@ For each microservice define a Logback-spring.xml file with the following conten
     <appender name="consoleAppender" class="ch.qos.logback.core.ConsoleAppender">
         <encoder>
             <charset>UTF-8</charset>
-            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} "serviceName": "The name of Microservice" [%C] [%thread] %-5level %logger{36} - %msg%n</Pattern>
+            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "servicename": "The name of Microservice" [%C] %logger{36} - %msg%n</Pattern>
         </encoder>
     </appender>
 
@@ -54,7 +67,7 @@ For each microservice define a Logback-spring.xml file with the following conten
 
         <encoder>
             <charset>UTF-8</charset>
-            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} "serviceName": "The name of Microservice" [%C] [%thread] %-5level %logger{36} - %msg%n</pattern>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "servicename": "The name of Microservice" [%C] %logger{36} - %msg%n</pattern>
         </encoder>
     </appender>
 
