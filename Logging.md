@@ -13,24 +13,24 @@ Create logstash.conf file with the following content then store it in: C:/usr/sh
 ```
 input {
   file {
-    path =>  "/logs/*.log" 
-    type => logs		
+     path =>  "/logs/*.log" 
+     type => logs		
   }
  }
 
 filter {
     grok {
-      match => { "message" => "\A%{TIMESTAMP_ISO8601:timestamp}\s+%{LOGLEVEL:loglevel}\s+%{NOTSPACE:thread}"}
-      overwrite => [ "message" ]
+       match => { "message" => "\A%{TIMESTAMP_ISO8601:timestamp}\s+%{LOGLEVEL:loglevel}\s+%{NOTSPACE:thread}"}
+       overwrite => [ "message" ]
     }
  date {
-    match => [ "timestamp" , "dd/MMM/yyyy:HH:mm:ss Z" ]
+     match => [ "timestamp" , "dd/MMM/yyyy:HH:mm:ss Z" ]
   }
 }
  
 output {
          elasticsearch {hosts => [ "elasticsearch:9200" ]
-		  index => "micro-%{servicename}"
+	 index => "micro-%{servicename}"
 	   }
 }
 ```
