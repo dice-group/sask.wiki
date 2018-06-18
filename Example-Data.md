@@ -6,10 +6,12 @@ Here are a few example sentences for extraction.
 
 - ```Xi Jinping is the president of China.```
 
-#### Cedric
+#### Cedric/FOX
 - ```Barack Obama is married to Michelle Obama.```
 - ```Tony Hall leads the BBC.```
 - ```Xi Jinping is the president of China.```
+- ```The philosopher and mathematician Leibniz was born in Leipzig in 1646 and attended the University of Leipzig from 1661-1666. The current chancellor of Germany, Angela Merkel, also attended this university. ```
+- ```Cologne German: Köln, Kölsch: Kölle is Germany's fourth-largest city (after Berlin, Hamburg, and Munich), and is the largest city both in the German Federal State of North Rhine-Westphalia and within the Rhine-Ruhr Metropolitan Area, one of the major European metropolitan areas with more than ten million inhabitants. Cologne is located on both sides of the Rhine River. The city's famous Cologne Cathedral (Kölner Dom) is the seat of the Catholic Archbishop of Cologne. The University of Cologne (Universität zu Köln) is one of Europe's oldest and largest universities.```
 
 #### Fred
 - ```Miles Davis was an american jazz musician.```
