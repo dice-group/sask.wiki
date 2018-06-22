@@ -16,9 +16,9 @@ Browse to [localhost:3030](http://localhost:3030) the credentials are are **admi
 ```
 docker logs fuseki 
 ```
-To specify a password use the following command while run the fuseki: 
+To override the admin-password use the following form: 
 ```
--e ADMIN_PASSWORD= "your password" 
+-e ADMIN_PASSWORD= yourPassword
 ```
 Login and then create a persistent dataset, name it "sask" and select "Persistent"
 
