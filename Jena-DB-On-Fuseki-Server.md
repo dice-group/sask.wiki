@@ -16,6 +16,10 @@ Browse to [localhost:3030](http://localhost:3030) the credentials are are **admi
 ```
 docker logs fuseki 
 ```
+To specify a password use the following command while run the fuseki: 
+```
+-e ADMIN_PASSWORD= "your password" 
+```
 Login and then create a persistent dataset, name it "sask" and select "Persistent"
 
 ## Accepted RDF format to be stored in dataset
