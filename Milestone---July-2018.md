@@ -168,6 +168,6 @@
 | Summary           |Study existing code and groom next development tasks| 
 | Start Date        | 2018-05-28 |   
 | End Date          | 2018-07-12 |   
-| Tasks             |  1. Set up development environment and clone SurniaQA repo 2. Create microservice to talk to SurniaQA (Sajjad & Nesara)|   
-| Deliverable       |  Due Date: 2018-06-05 Type:  Tasks on trello/git for next development cycle  |
+| Tasks             | 1.Set up development environment and clone SurniaQA repo. 2. Testing of SASK 3. Setup SurniaQA with autoindex 4. Create microservice to talk to SurniaQA (Sajjad & Nesara)|   
+| Deliverable       |  Due Date: 2018-07-12 Type:  Tasks on trello/git for next development cycle  |
 
