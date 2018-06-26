@@ -23,6 +23,7 @@ Port  | Type             | Application
 9191  | Microservice     | Chatbot
 5601  | Web-Interface    | Kibana
 9200  | Web-Interface    | Elasticsearch
+9300  | Web-Interface    | Elasticsearch
 5044  | Web-Interface    | Logstash
 9601  | Microservice     | Exception Hanlding
 
