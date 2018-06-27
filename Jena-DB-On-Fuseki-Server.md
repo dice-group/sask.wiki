@@ -21,7 +21,7 @@ To override the admin-password use the following form:
 ```
 -e ADMIN_PASSWORD= yourPassword
 ```
-# Login and then create a persistent dataset, name it "sask" and select "Persistent"
+##### Login and then create a persistent dataset, name it "sask" and select "Persistent"
 
 ## Accepted RDF format to be stored in dataset
 •	N-Triples
