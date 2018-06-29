@@ -2,12 +2,18 @@
 Download image, start and run Elasticsearch Kibana and Logstash docker containers. The order of running them is important :
 ```
 Elasticsearch
+Windows: 
 docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
 
+Linux: 
 sudo docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v "$PWD/esdata/":/usr/share/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
 ```
 ```
 Kibana
+Windows: 
+docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
+
+Linux: 
 sudo docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
 ```
 ### Logstash configuration file:
@@ -35,8 +41,10 @@ output {
 ```
 ```
 Logstash
+Windows: 
 docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v C:/usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v c:/logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
 
+Linux: 
 sudo docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v /usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v /logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
 ```
 ### Logback configuration file:
