@@ -6,7 +6,7 @@ Windows:
 docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v C:/esdata:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
 
 Linux: 
-sudo docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v "$PWD/esdata/":/usr/share/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
+sudo docker run -d --name elasticsearch  -p 9200:9200 -p 9300:9300 -v "/esdata/":/usr/share/data docker.elastic.co/elasticsearch/elasticsearch:6.0.1
 ```
 ```
 Kibana
