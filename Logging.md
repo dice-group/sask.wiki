@@ -17,7 +17,7 @@ Linux:
 sudo docker run --name kibana --link elasticsearch:elasticsearch -p 5601:5601 -d docker.elastic.co/kibana/kibana:6.0.1
 ```
 ### Logstash configuration file:
-Create logstash.conf file with the following content then store it in: C:/usr/share/logstash/pipeline/
+Create ```logstash.conf``` file with the following content then store it in: ```C:/usr/share/logstash/pipeline/``` or ```/usr/share/logstash/pipeline/```
 ```
 input {
   file {
