@@ -50,8 +50,8 @@ docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logs
 Linux: 
 sudo docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name logstash --link elasticsearch:elasticsearch -v /usr/share/logstash/pipeline/:/usr/share/logstash/pipeline/ -v /logs/:/logs docker.elastic.co/logstash/logstash:6.0.1 -f /usr/share/logstash/pipeline/logstash.conf
 ```
-### Hint:<br/> 
-Logs and Esdata folder used by Logstash and Elasricsearch running containers should be accessible.  
+#### Hint:<br/> 
+Logs and Esdata folder used by Logstash and Elasricsearch running containers should be accessible. <br/> 
 ### Logback configuration file:
 For each new microservice a Logback-spring.xml configuration file with exactly the following content should be defined. Replace "The name of Microservice" with microservice name.
 
