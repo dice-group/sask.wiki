@@ -93,5 +93,6 @@ For each new microservice a ```Logback-spring.xml``` configuration file with exa
     </root>
 </configuration>
 ```
-
+##### Kibana UI is currently accessible under the following address: 
+[Kibana](project-group-search-extraction-staging.cs.uni-paderborn.de:5601/app/kibana)
 
