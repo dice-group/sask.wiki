@@ -18,6 +18,6 @@ Type        | Count  | Task
 ------------|--------|------------
 repo        | 1      | Provides a permanent data store for files
 executer    | 1      | Provides methods to execute a workflow
-database    | 1      | Provides a permanent data store for rdf tripples
+db          | 1      | Provides a permanent data store for rdf tripples
 webclient   | 1      | Provides the UI
 extractor   | any    | Provides methods to extract data
