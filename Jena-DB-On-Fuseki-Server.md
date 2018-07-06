@@ -17,8 +17,7 @@ Browse to [localhost:3030](http://localhost:3030) the credentials are are **admi
 ```
 docker logs fuseki 
 ```
-##### Login and then create a persistent dataset, name it "sask" and select "Persistent"
-
+##### Login and then create a _persistent _dataset, name it "sask" 
 To override the admin-password use the following form: 
 ```
 -e ADMIN_PASSWORD= yourMewPassword
