@@ -7,8 +7,8 @@ docker pull stain/jena-fuseki:3.4.0
 ```
 Run:
 ```
-docker run -d --name fuseki -e ADMIN_PASSWORD= sask12345 -p 3030:3030 -v C:/data/fuseki:/fuseki stain/jena-fuseki:3.4.0
-sudo docker run -d --name fuseki -e ADMIN_PASSWORD= sask12345 -p 3030:3030 -v /ssd/data/fuseki:/fuseki stain/jena-fuseki:3.4.0
+docker run -d --name fuseki -e ADMIN_PASSWORD=sask12345 -p 3030:3030 -v C:/data/fuseki:/fuseki stain/jena-fuseki:3.4.0
+sudo docker run -d --name fuseki -e ADMIN_PASSWORD=sask12345 -p 3030:3030 -v /ssd/data/fuseki:/fuseki stain/jena-fuseki:3.4.0
 ```
 If the C:/data/fuseki folder was not created automatically(after running above command), create it firstly then run the command.
 
