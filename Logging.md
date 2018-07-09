@@ -53,44 +53,46 @@ sudo docker run -h docker.elastic.co/logstash/logstash:6.0.1 -p 5044:5044 --name
 #### Hint:<br/> 
 Logs and Esdata folder used by Logstash and Elasricsearch running containers should be accessible. <br/> 
 ### Logback configuration file:
-For each new microservice a ```Logback-spring.xml``` configuration file with exactly the following content should be defined. Replace "The name of Microservice" with microservice name.
-
+For each new microservice a ```Logback-spring.xml``` configuration file with exactly the following content should be defined. 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration scan="true">
-    <property name="DEV_HOME" value="logging"/>
-    <appender name="consoleAppender" class="ch.qos.logback.core.ConsoleAppender">
-        <encoder>
-            <charset>UTF-8</charset>
-            <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "The name of Microservice" [%C] %logger{36} - %msg%n</Pattern>
-        </encoder>
-    </appender>
 
-    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
-        <file>${DEV_HOME}/The name of Microservice.log</file>
-        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
-            <!-- daily rollover. -->
-            <fileNamePattern>${DEV_HOME}/archived/The name of Microservice.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+	<appender name="consoleAppender" class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<charset>UTF-8</charset>
+			<Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "@project.artifactId@" [%C] %logger{36} - %msg%n</Pattern> 
+		</encoder>
+	</appender>
 
-            <timeBasedFileNamingAndTriggeringPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
-                <maxFileSize>10MB</maxFileSize>
-            </timeBasedFileNamingAndTriggeringPolicy>
-            <!-- keep 7 days' worth of history -->
-            <maxHistory>7</maxHistory>
-        </rollingPolicy>
+	<appender name="FILE"
+		class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<file>@logback.dir@@project.artifactId@.log</file>
+		<rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<!-- daily rollover. -->
+			<fileNamePattern>@logback.archive@@project.artifactId@.%d{yyyy-MM-dd}.%i.log
+			</fileNamePattern>
 
-        <encoder>
-            <charset>UTF-8</charset>
-            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "The name of Microservice" [%C] %logger{36} - %msg%n</pattern>
-        </encoder>
-    </appender>
+			<timeBasedFileNamingAndTriggeringPolicy
+				class="ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP">
+				<maxFileSize>10MB</maxFileSize>
+			</timeBasedFileNamingAndTriggeringPolicy>
+			<!-- keep 7 days' worth of history -->
+			<maxHistory>7</maxHistory>
+		</rollingPolicy>
 
-    <root level="WARN">
-        <appender-ref ref="FILE"/>
-    </root>
-    <root level="WARN">
-        <appender-ref ref="consoleAppender" />
-    </root>
+		<encoder>
+			<charset>UTF-8</charset>
+			<Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] "@project.artifactId@" [%C] %logger{36} - %msg%n</Pattern> 
+		</encoder>
+	</appender>
+
+	<root level="@logback.level.file@">
+		<appender-ref ref="FILE" />
+	</root>
+	<root level="@logback.level.console@">
+		<appender-ref ref="consoleAppender" />
+	</root>
 </configuration>
 ```
 ##### Kibana UI is currently accessible under the following address: 
