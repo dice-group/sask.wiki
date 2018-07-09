@@ -11,3 +11,5 @@ Currently TAIPAN works but the output needs to process with Sparqlify (https://g
 
 ## TODO
 Build a docker image for Sparqlify.
+
+http://aksw.org/Projects/Sparqlify.html
