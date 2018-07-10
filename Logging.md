@@ -31,7 +31,7 @@ input {
 
 filter {
     grok {
-      match => { "message" => "\A%{TIMESTAMP_ISO8601:timestamp}\s+%{LOGLEVEL:loglevel}\s+%{NOTSPACE:thread}\s+\"%{WORD:service_name}\"\s+%{GREEDYDATA:msg}"}
+      match => { "message" => "\A%{TIMESTAMP_ISO8601:timestamp}\s+%{LOGLEVEL:loglevel}\s+%{NOTSPACE:thread}\s+\"%{DATA:service_name}\"\s+%{GREEDYDATA:msg}"}
 remove_field => [ "message" ]
     }
 }
