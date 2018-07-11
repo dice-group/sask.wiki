@@ -3,7 +3,7 @@ The following ports are reserved.
 
 Port  | Type             | Application
 ------|------------------|------------
-1111  | Discovery server | Eureka
+8761  | Discovery server | Eureka
 2222  | Microservice     | FOX
 2223  | Microservice     | Fred
 2224  | Microservice     | Spotlight
