@@ -16,7 +16,7 @@ sudo docker run -p 8761:8761 -v /logs/:/logs --net sask --name "eureka-server" -
 ```
 This works for all microservices.
 
-In addition, the docker run command from [fuseki](https://github.com/dice-group/sask/wiki/Jena-DB-On-Fuseki-Server) and [hadoop](https://github.com/dice-group/sask/wiki/Hadoop) are slightly different from the local ones.
+In addition, the docker run command from [fuseki](https://github.com/dice-group/sask/wiki/Jena-DB-On-Fuseki-Server),[hadoop](https://github.com/dice-group/sask/wiki/Hadoop) and [TAIPAN](https://github.com/dice-group/sask/wiki/taipan) are slightly different from the local ones.
 ```
 sudo docker run -it -p 50070:50070 -p 50075:50075 -p 2401:8088 --net sask --name "hadoop" -h hadoop sequenceiq/hadoop-docker:2.7.0 /etc/bootstrap.sh -bash -u $(date -u +%m%d%H%M%Y)
 ```
