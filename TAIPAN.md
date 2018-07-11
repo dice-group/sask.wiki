@@ -1,3 +1,5 @@
+TAIPAN is a generic approach to the extraction of RDF triples from tables. Currently the microservice works well, but it needs the system Sparqlify to create RDF triples. TAIPAN is responsible for SML mapping, subject column identification and property recommendation.
+
 ## dicegroup/taipan Docker image
 ```
 docker pull dicegroup/taipan
