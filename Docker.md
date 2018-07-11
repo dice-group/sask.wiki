@@ -24,6 +24,6 @@ sudo docker run -it -p 50070:50070 -p 50075:50075 -p 2401:8088 --net sask --name
 sudo docker run -d --name fuseki --net sask -p 3030:3030 -v /ssd/data/fuseki:/fuseki stain/jena-fuseki:3.4.0
 ```
 ```
-docker run -it -p 5000:5000 --net sask -h localhost dicegroup/taipan:latest
+docker run -it -p 5000:5000 --net sask -h TAIPAN dicegroup/taipan:latest
 ```
 ```
