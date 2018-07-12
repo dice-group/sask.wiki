@@ -26,6 +26,7 @@ Port  | Type             | Application
 9300  | Web-Interface    | Elasticsearch
 5044  | Web-Interface    | Logstash
 9601  | Microservice     | Exception Hanlding
+8082  | Microservice     | QA
 
 ### Structure
 The microservice structure currently without generalized extractor interface. The general internal structure of a microservice is explained in [[Microservice structure]]
