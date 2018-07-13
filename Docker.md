@@ -1,15 +1,19 @@
 Setup the project for docker support. The docker container should be build with the ```linux``` and ```docker``` profiles.
 
-For example, if you want to run the eureka-server on your local windows machine you can use the following command:
-```
-mvn clean spring-boot:run -P local,windows
-```
+### Build for docker
 
 If you want to build a Docker container from a microservice, use the following command:
 You need to run this command on a linux machine
 ```
 sudo mvn clean install dockerfile:build -P docker,linux
 ```
+### Run
+
+In this cases we run the docker container in the ```sask``` net work. To create this network use the following command:
+```
+docker network create sask
+```
+
 To run a docker container use:
 ```
 sudo docker run -p 8761:8761 -v /logs/:/logs --net sask --name "eureka-server" -t dicegroup/sask-eureka
