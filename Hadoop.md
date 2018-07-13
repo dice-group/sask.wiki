@@ -38,3 +38,9 @@ The following diagramm represents the communication between the microservices an
 <p align="center">
 <img src="http://fs1.directupload.net/images/180313/4ceb66mv.jpg" width="100%" height="auto">
 </p>
+
+### Commands
+restart nodes
+```
+/usr/local/hadoop/sbin/./stop-dfs.sh;/usr/local/hadoop/sbin/./start-dfs.sh
+```
